@@ -1,48 +1,90 @@
 # 👋 Hi, I'm Kishan!
 
-**Cybersecurity Engineer | AI Systems Builder | Independent Developer**
+**AI Systems Builder | Cybersecurity Engineer | Independent Developer**
 
-I love exploring how technology works, breaking things to understand their weaknesses, and building my own solutions when I feel something is missing.
+I build AI systems, experiment with language models, develop operating-system infrastructure, and explore security from both offensive and defensive perspectives.
 
-🚀 Currently building **Buddy Platform**, a local-first AI desktop platform with dedicated AGENTIC and CODING workspaces.
+My work spans agentic AI, LLM engineering, AI security, systems programming, and cybersecurity. I enjoy understanding complex systems at their foundations and building practical solutions through experimentation, engineering, and continuous testing.
 
-🧠 Creator of **Chitti**, my fine-tuned 7B coding model.
+## 🚀 Currently Building
 
-## 🔥 What I'm Interested In
+- **[Buddy Platform](https://bp.buddyplatform.workers.dev)** — A local-first AI desktop platform with dedicated AGENTIC, CODING, and RESEARCH workspaces, agent orchestration, dynamic MCP integration, and user-controlled workflows.
 
-- Cybersecurity & Offensive Security
-- AI Systems & AI Agents
-- LLM Security & Red Teaming
-- Applied AI/ML & Model Fine-Tuning
-- Secure AI Infrastructure
-- Software Engineering
+- **[SUTRA-OS](https://github.com/Ki1shan/sutra-os)** — An experimental AI-native x86_64 operating system built from the ground up in C and Assembly, featuring a custom kernel, capability-based security, networking, package management, and native userspace AI inference.
 
-## 🚀 Featured Projects
+- **[Chitti](https://huggingface.co/K1shan/Chitti-coder)** — My fine-tuned 7B coding model based on Qwen2.5-Coder-7B-Instruct, developed using LoRA and abliteration.
 
-**Buddy Platform**  
-A local-first AI desktop platform focused on user control over data, models and workflows.
+## 🔥 Featured Projects
 
-**Chitti**  
-My independently developed fine-tuned 7B coding model, achieving 76.83% on HumanEval+.
+| Project | Description |
+|---|---|
+| **Buddy Platform** | Local-first agentic AI desktop platform and custom AI harness. |
+| **SUTRA-OS** | Experimental AI-native operating system with native model inference. |
+| **Chitti** | Fine-tuned 7B coding model with independent benchmark evaluations. |
+| **BugHunter** | AI-assisted offensive security and vulnerability research framework. |
+| **PACS Security Auditor** | Healthcare cybersecurity project focused on DICOM/PACS security. |
+| **ShieldNet** | Machine-learning-based network intrusion detection project. |
+| **AB** | Non-LLM cognitive architecture exploring structured reasoning and learning. |
 
-**BugHunter**  
-An AI-assisted offensive security framework for vulnerability research.
+## 🧠 AI & Model Engineering
 
-**PACS Security Auditor**  
-A healthcare cybersecurity project focused on DICOM/PACS security.
+- LLM Fine-Tuning and Model Evaluation
+- LoRA and Parameter-Efficient Fine-Tuning
+- Representation Engineering
+- Agentic AI and Multi-Agent Orchestration
+- AI Harness and Tool-Calling Architecture
+- MCP Integration
+- AI Security and Adversarial Testing
+- Local Model Deployment and Inference
 
-**ShieldNet**  
-A network intrusion detection project built using machine learning.
+## 🔐 Cybersecurity
 
-## 🛠️ My Approach
+- Web Application and API Security
+- Vulnerability Assessment and Penetration Testing
+- Offensive Security and Red Teaming
+- LLM and AI Agent Security
+- Prompt Injection and Tool Abuse Research
+- Network Security and Threat Detection
+- Security Automation
+- OWASP Top 10 and MITRE ATT&CK
 
-I enjoy building things from scratch, experimenting with new ideas, debugging difficult problems and testing what I build.
+## ⚙️ Systems & Development
 
-I believe in learning by doing, measuring results and shipping real working software.
+**Languages:** Python, C, C++, Assembly, JavaScript
 
-## 🌐 Find Me Here
+**AI/ML:** PyTorch, Hugging Face, Transformers, PEFT, LoRA, Unsloth, TRL
+
+**Backend:** FastAPI, Flask, Node.js
+
+**Frontend:** React, HTML, CSS
+
+**Infrastructure:** Linux, Docker, Git, PostgreSQL, SQLite, CUDA
+
+**Security Tools:** Burp Suite, Nmap, Metasploit, Wireshark, Nessus
+
+## 🏆 Recognition & Highlights
+
+- Featured in **Marimo Newsletter #26** for my work on Chitti.
+- Achieved **76.83% on HumanEval+** with Chitti.
+- Achieved **67.49% on MultiPL-E** and **23.5% on LiveCodeBench** in reported evaluations.
+- Received **$100 in the Gray Swan Arena Challenge**.
+- Independently evaluated Chitti on the AI2 ARC Challenge through the TPN evaluation pipeline.
+
+## 🛠️ My Engineering Philosophy
+
+- Build and test rather than just theorize.
+- Understand systems from their foundations.
+- Prefer measurable results over unsupported claims.
+- Treat security as an engineering requirement, not an afterthought.
+- Experiment, document, debug, and improve continuously.
+
+## 🌐 Connect With Me
 
 - **Portfolio:** https://kishannportfolio.netlify.app/
 - **LinkedIn:** https://linkedin.com/in/kkishann
+- **GitHub:** https://github.com/Ki1shan
+- **Hugging Face:** https://huggingface.co/K1shan
 
-Always building, always learning. 🚀
+---
+
+*Building AI systems, exploring security, and engineering what's next.* 🚀
